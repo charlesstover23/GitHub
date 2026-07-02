@@ -1,0 +1,10 @@
+# Installed app + downloaded weights should never be committed
+ComfyUI/
+run_comfyui.sh
+run_comfyui.ps1
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+output/
+venv/
